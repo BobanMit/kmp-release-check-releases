@@ -2,17 +2,21 @@ kmp-release-check: Free Use Licence (test period)
 
 Copyright (c) 2026 BMK HUB DOOEL, Skopje. All rights reserved.
 
-1. Grant. You may download and run kmp-release-check (the "Software") free of
-   charge, on your own projects and your employer's or clients' projects that
-   you work on, including in CI. You may keep copies for that use.
+1. Grant. BMK HUB DOOEL grants you a non-exclusive, non-transferable licence
+   to download and run kmp-release-check (the "Software") free of charge, on
+   your own projects and on your employer's or clients' projects that you work
+   on, including in CI. You may copy it within your own organisation for that
+   use (for example onto team machines or into a CI cache). BMK HUB DOOEL
+   keeps all other rights and owns the Software and its rule data.
 
 2. Not allowed. You may not sell, resell, rent, sublicense or redistribute
    the Software or the rule data it contains, in whole or in part, whether
-   modified or not, and whether for money or free of charge. This includes
-   bundling it in another product or service, hosting it as a service for
-   others, and re-publishing the JAR. Link to the official download page
-   instead. You may not reverse engineer or decompile it, except where the law
-   allows this despite this clause.
+   modified or not, and whether for money or free of charge, to anyone outside
+   your own organisation. This includes bundling it in another product or
+   service, hosting it as a service for others, and re-publishing the JAR.
+   Link to the official download page instead. You may not modify, reverse
+   engineer or decompile it, except where the law allows this despite this
+   clause.
 
 3. Reports. Output the Software produces about your projects is yours.
 
@@ -21,12 +25,16 @@ Copyright (c) 2026 BMK HUB DOOEL, Skopje. All rights reserved.
    responsible for your own releases. To the extent the law allows, BMK HUB
    DOOEL is not liable for any loss arising from use of the Software.
 
-5. Ending. This licence ends automatically if you break it. BMK HUB DOOEL may
-   offer later versions under different terms (for example open source).
-   Versions you already downloaded stay under these terms.
+5. Ending. This licence ends automatically if you break it, and then you must
+   delete your copies. BMK HUB DOOEL may offer later versions under different
+   terms (for example open source). Versions you already downloaded stay under
+   these terms.
 
-6. Third-party components. The Software bundles open-source libraries (for
-   example Clikt, kotlinx.serialization, kaml, JNA). They stay under their own
-   licences, which this licence does not change or restrict.
+6. Third-party components. The Software bundles open-source libraries. They
+   stay under their own licences, which this licence does not change or
+   restrict. See THIRD-PARTY-NOTICES.txt.
+
+7. Law. This licence is governed by the laws of North Macedonia. The courts
+   in Skopje decide disputes, unless mandatory consumer law says otherwise.
 
 Contact: via the BMK HUB website.
