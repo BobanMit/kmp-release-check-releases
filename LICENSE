@@ -1,0 +1,32 @@
+kmp-release-check: Free Use Licence (test period)
+
+Copyright (c) 2026 BMK HUB DOOEL, Skopje. All rights reserved.
+
+1. Grant. You may download and run kmp-release-check (the "Software") free of
+   charge, on your own projects and your employer's or clients' projects that
+   you work on, including in CI. You may keep copies for that use.
+
+2. Not allowed. You may not sell, resell, rent, sublicense or redistribute
+   the Software or the rule data it contains, in whole or in part, whether
+   modified or not, and whether for money or free of charge. This includes
+   bundling it in another product or service, hosting it as a service for
+   others, and re-publishing the JAR. Link to the official download page
+   instead. You may not reverse engineer or decompile it, except where the law
+   allows this despite this clause.
+
+3. Reports. Output the Software produces about your projects is yours.
+
+4. No warranty. The Software and its rule data are provided "as is". Store
+   policies change; findings can be incomplete or out of date. You are
+   responsible for your own releases. To the extent the law allows, BMK HUB
+   DOOEL is not liable for any loss arising from use of the Software.
+
+5. Ending. This licence ends automatically if you break it. BMK HUB DOOEL may
+   offer later versions under different terms (for example open source).
+   Versions you already downloaded stay under these terms.
+
+6. Third-party components. The Software bundles open-source libraries (for
+   example Clikt, kotlinx.serialization, kaml, JNA). They stay under their own
+   licences, which this licence does not change or restrict.
+
+Contact: via the BMK HUB website.
